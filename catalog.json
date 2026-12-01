@@ -1,0 +1,6 @@
+{
+ "format": 1,
+ "key": "b74837412f4b",
+ "sig": "MEYCIQC+WHp5rnXZAfVsfQH2v9sN+yxRDa72GCA7w4pLVGrniQIhAItaQDhcr0hnwUuj77TLOUOJ065nQRsr2e0aaImaGQfi",
+ "signed": "{\"format\":1,\"seq\":1796167502818,\"made\":\"2026-12-01T23:25:02.818Z\",\"home\":\"https://github.com/lorduaremyhope/aj-church-presenter\",\"app\":null,\"library\":{\"salt\":\"01xx/E2V18ENaqftkmPB7Q==\",\"iter\":210000,\"check\":\"k5y+NEYlv/hVuQX8zFS/KSoli2r+Tuh9rXRddD8HhGg=\"},\"packs\":[]}"
+}
