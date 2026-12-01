@@ -1,6 +1,6 @@
 {
  "format": 1,
  "key": "b74837412f4b",
- "sig": "MEYCIQC+WHp5rnXZAfVsfQH2v9sN+yxRDa72GCA7w4pLVGrniQIhAItaQDhcr0hnwUuj77TLOUOJ065nQRsr2e0aaImaGQfi",
- "signed": "{\"format\":1,\"seq\":1796167502818,\"made\":\"2026-12-01T23:25:02.818Z\",\"home\":\"https://github.com/lorduaremyhope/aj-church-presenter\",\"app\":null,\"library\":{\"salt\":\"01xx/E2V18ENaqftkmPB7Q==\",\"iter\":210000,\"check\":\"k5y+NEYlv/hVuQX8zFS/KSoli2r+Tuh9rXRddD8HhGg=\"},\"packs\":[]}"
+ "sig": "MEUCIQC0syzgndgDSSuwMinfZSLEKVxfJIaqjX3FmJiweM0EUQIgUwsZtj2S9TqXoqaqAL+3/mDIvVK0XNW33nXk+GBh8Pk=",
+ "signed": "{\"format\":1,\"seq\":1796167593573,\"made\":\"2026-12-01T23:26:33.573Z\",\"home\":\"https://github.com/lorduaremyhope/aj-church-presenter\",\"app\":{\"version\":\"1.12.6\",\"notes\":\"\",\"file\":{\"url\":\"https://github.com/lorduaremyhope/aj-church-presenter/releases/download/v1.12.6/ChurchPresenter-1.12.6-update.zip\",\"size\":20195278,\"sha256\":\"5cc09313ab220c25a48c9fcee2fc9731624ebe227684d9ab629b53b8b17f0415\",\"name\":\"ChurchPresenter-1.12.6-update.zip\"},\"deps\":[\"archiver\",\"atem-connection\",\"cloudflared\",\"express\",\"multer\",\"obs-websocket-js\",\"qrcode\",\"socket.io\",\"ws\",\"yauzl\"],\"full\":{},\"at\":\"2026-12-01T23:26:33.565Z\"},\"library\":{\"salt\":\"01xx/E2V18ENaqftkmPB7Q==\",\"iter\":210000,\"check\":\"k5y+NEYlv/hVuQX8zFS/KSoli2r+Tuh9rXRddD8HhGg=\"},\"packs\":[]}"
 }
